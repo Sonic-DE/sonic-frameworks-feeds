@@ -2,6 +2,10 @@
 
 Sonic Frameworks Feeds lets SonicDE apps read news and blog feeds such as RSS and Atom.
 
+## 6.33.0 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.31.0 (2026-10-20)
 
 No SonicDE-specific changes in this release; it brings the package up to date with upstream.
